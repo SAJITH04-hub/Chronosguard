@@ -1,0 +1,7 @@
+{
+  "name": "ChronosGuard",
+  "description": "A Web3 audio IP protection platform allowing creators to stamp originals, detect copies, and manage ownership rights using blockchain simulation and AI.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}

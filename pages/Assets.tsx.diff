@@ -1,0 +1,10 @@
+<Download className="w-3 h-3" /> IPFS
+</Button>
+=======
+<Button 
+  variant="secondary" 
+  className="flex-1 text-xs h-9" 
+  onClick={() => window.open(asset.ipfsUrl, '_blank')}
+>
+  <Download className="w-3 h-3" /> IPFS
+</Button>
